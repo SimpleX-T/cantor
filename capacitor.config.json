@@ -1,0 +1,16 @@
+{
+  "appId": "app.cantor.studio",
+  "appName": "Cantor",
+  "webDir": "dist",
+  "backgroundColor": "#f3efe6",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "StatusBar": {
+      "overlaysWebView": false,
+      "style": "LIGHT",
+      "backgroundColor": "#f3efe6"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Cantor — sol-fa composition studio",
+  "short_name": "Cantor",
+  "description": "Write tonic sol-fa, hear every part, and export compact choral scores.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3efe6",
+  "theme_color": "#f3efe6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "/",
+      "accept": {
+        "application/vnd.cantor.score": [".cantor"]
+      }
+    }
+  ]
+}
